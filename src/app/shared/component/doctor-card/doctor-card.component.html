@@ -1,0 +1,6 @@
+<ul class="list-group">
+    <li *ngFor="let doctor of doctorObj" class="list-group-item d-flex justify-content-between">
+        {{doctor.name}}
+        <button mat-raised-button color="primary" [routerLink]="['/doctor',doctor.id]">View Details</button>
+    </li>
+</ul>

@@ -1,0 +1,19 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+            <button routerLink="/doctor/add" mat-raised-button color="accent" class="px-4 py-2 shadow">
+                <mat-icon class="me-2">add</mat-icon>
+                Add Doctor
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 offset-3">
+            <app-doctor-card [doctorObj]="docArr"></app-doctor-card>
+        </div>
+    </div>
+</div>
